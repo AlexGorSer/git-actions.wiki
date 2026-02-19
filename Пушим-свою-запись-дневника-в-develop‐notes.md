@@ -1,7 +1,8 @@
 * В ветке develop-notes создаем ветку со своим ником github (develop-notes-whaleisajoy)
 * Создаем папку свою
 * Создаем запись
-* `git commit -m 'prefix: your message'`
+* `git add .`
+* `git commit -m 'docs: your message'`
 * `git push`
 * Pull request в ветку develop-notes
 * Мерджим (<- тут твоя ветка автоматически удалится)
