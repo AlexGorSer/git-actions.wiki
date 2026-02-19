@@ -1,9 +1,10 @@
-1. В ветке develop-notes создаем ветку со своим ником github (develop-notes-whaleisajoy)
-2. Создаем папку свою
-3. Создаем запись
-4. `git push`
-5. Pull request в ветку develop-notes
-6. Мерджим (<- тут твоя ветка автоматически удалится)
-7. В своей локальной ветке делаем git pull
-8. И создаем свою новую записаь
-9. Repeat
+* В ветке develop-notes создаем ветку со своим ником github (develop-notes-whaleisajoy)
+* Создаем папку свою
+* Создаем запись
+* `git commit -m 'prefix: your message'`
+* `git push`
+* Pull request в ветку develop-notes
+* Мерджим (<- тут твоя ветка автоматически удалится)
+* В своей локальной ветке делаем git pull
+* И создаем свою новую записаь
+* Repeat
