@@ -1,5 +1,5 @@
 * В ветке develop-notes создаем ветку со своим ником github (develop-notes-whaleisajoy)
-* Создаем папку свою
+* Создаем папку свою 
 * Создаем запись
 * `git add .`
 * `git commit -m 'docs: your message'`
